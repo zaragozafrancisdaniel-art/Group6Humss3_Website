@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BreathEasy Project</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body, html { height: 100%; font-family:'Poppins', sans-serif; }
+
+    /* Background with overlay */
+    .hero {
+      position: relative;
+      height: 100vh;
+      background-image: url('plastics-in-ocean-water-illustration-696x392.jpg'); /* keep exact file name */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero::before {
+      content:"";
+      position:absolute;
+      inset:0;
+      background: rgba(0,0,0,0.55);
+      z-index:1;
+    }
+
+    /* Header */
+    header {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 60px);
+      max-width: 1200px;
+      background: rgba(255,255,255,0.9);
+      backdrop-filter: blur(8px);
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+      z-index: 10;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+    header img { height: 40px; margin-right: 10px; }
+    .brand { display: flex; align-items: center; font-weight:600; color:#0b1220; }
+    /* small, muted location next to title */
+    .brand .location { margin-left: 10px; font-weight:400; color:#6b7280; font-size:0.95rem; }
+
+    nav { margin-left:auto; display:flex; gap:20px; }
+    nav a { text-decoration:none; color:#0b1220; font-weight:600; transition:.2s; }
+    nav a:hover { color:#b22222; }
+
+    /* Buttons for login/signup */
+    .auth-buttons {
+      display: flex;
+      gap: 10px;
+      margin-left: 20px;
+    }
+    .auth-buttons a {
+      padding: 8px 18px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all .3s ease;
+    }
+    .login-btn {
+      background: transparent;
+      border: 2px solid #b22222;
+      color: #b22222;
+    }
+    .login-btn:hover {
+      background:#b22222;
+      color:white;
+    }
+    .signup-btn {
+      background:#b22222;
+      color:white;
+    }
+    .signup-btn:hover {
+      background:#8b1a1a;
+    }
+
+    /* Hero content */
+    .hero-content {
+      position: relative;
+      z-index:2;
+      color:white;
+      max-width:800px;
+      padding:20px;
+    }
+    .hero-content h1 {
+      font-size:3rem;
+      font-weight:700;
+      margin-bottom:15px;
+      text-shadow:0 4px 12px rgba(0,0,0,0.6);
+    }
+    .hero-content p { font-size:1.2rem; margin-bottom:20px; }
+    .btn {
+      display:inline-block;
+      padding:12px 28px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+      background:#b22222;
+      color:white;
+      transition:all .3s ease;
+    }
+    .btn:hover { background:#8b1a1a; transform:translateY(-2px); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="emblem.png" alt="EAC Logo">
+      <span>BreathEasy Project</span><span class="location">(Barangay 799)</span>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#">Members</a>
+      <a href="#">Contents</a>
+    </nav>
+    <div class="auth-buttons">
+      <a href="#" class="login-btn">Login</a>
+      <a href="#" class="signup-btn">Sign Up</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to the BreathEasy Project</h1>
+      <p>“We do what is right and give our best for the welfare of others.”</p>
+      <a href="know-more.html" class="btn">Know More</a>
+    </div>
+  </section>
+</body>
+</html>
